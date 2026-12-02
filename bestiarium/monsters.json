@@ -355,7 +355,7 @@
         {
           "name": "Longsword",
           "type": "S",
-          "hit": "+5/+0",
+          "hit": "+6/+1",
           "dam": "1d8+3",
           "note": ""
         },
@@ -376,7 +376,7 @@
       ],
       "abilities": [],
       "review": false,
-      "updatedAt": null,
+      "updatedAt": "2026-12-02T14:29:17.993Z",
       "hp": "47",
       "abs": "",
       "ac": "10",
@@ -387,7 +387,7 @@
       "armour": "",
       "loreDc": "",
       "skills": "<p>14 PP weapon(+4/) FF (hit+2,crit+1), Regular(+3 HP, +1 wis,bal save) / Actions (adv parry); adv hit*</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L7): +2 hit, +1 crit range med sit favoritvåben.</p>",
+      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L7): +3 hit med sit favoritvåben.</p>",
       "tactics": "",
       "lore": "",
       "notes": "<p>To hit (base): 7</p><p>Gammel statblok: Mus +3, Aim 0, Bal 0, Hea +2, Int 0, Wis 0, Cha 0 · hp 49 · angreb Longsword 13/8 1d8+3, M. Shield 12 2d6+3, Crossbow 9/4 1d8+2</p>"
@@ -3525,14 +3525,14 @@
         {
           "name": "Weapon x2",
           "type": "",
-          "hit": "+7/+2",
+          "hit": "+8/+3",
           "dam": "1d8+3",
           "note": ""
         }
       ],
       "abilities": [],
       "review": false,
-      "updatedAt": null,
+      "updatedAt": "2026-12-02T14:29:18.136Z",
       "hp": "40",
       "abs": "",
       "ac": "12",
@@ -3543,7 +3543,7 @@
       "armour": "",
       "loreDc": "",
       "skills": "<p>Skills:</p><p>lvl 1+First aid(10), Riding(11), walking(10),</p><p>lvl3+tactics (10), survival (9)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L7): +2 hit, +1 crit range med sit favoritvåben.</p>",
+      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L7): +3 hit med sit favoritvåben.</p>",
       "tactics": "<p>Using: Spear and body-shield. 2ndary either shortsword or javelin.</p><p>Tactics and abilities.</p><p>Lvl 1: Myrmidon armor (4/4/2) +1 moint, -2 move</p><p>Level 5+7 will normally have quality items (not included)</p>",
       "lore": "",
       "notes": "<p>lvl | 2 | 3 | 4 | 5* | 7*</p><p>HP | 42 | 46 | 50 | 55 | 68</p><p>AC | 9 | 9 | 9 | 9 | 9</p><p>Save | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 7/7/12/11</p><p>ThAC0-melee | 19 | 17 | 16 | 14 | 11</p><p>Dam(+) | 1d8+3 | 1d8+3 | 1d8+4 | 1d8+4 | 1d8+5</p><p>Spd | 5 | 4 | 3 | 3 | 2</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>ThAC0-Shield | 15 | 13 | 12 | 10 | 7</p><p>Parry | 2d6+7 | 2d6+7 | 2d6+7 | 2d6+8 | 2d6+9</p><p>ThAC0-mis | 19 | 17 | 16 | 14 | 11</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>Spd | 4 | 4 | 3 | 3 | 2</p><p>Gammel statblok: Mus 17, Sta 17, Aim 14, Bal 14, Hea 13, Int 9, Wis 9, Cha 13/13 · hp 68 · angreb Weapon  1d8+5</p>"
@@ -5021,5 +5021,5 @@
       "updatedAt": null
     }
   ],
-  "updatedAt": "2026-11-22T11:15:03.505Z"
+  "updatedAt": "2026-12-02T14:29:18.178Z"
 }
