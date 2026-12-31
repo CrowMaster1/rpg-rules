@@ -388,10 +388,12 @@
           "note": ""
         }
       ],
-      "abilities": [],
-      "review": true,
+      "abilities": [
+        "beserk"
+      ],
+      "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T16:14:09.491Z",
+      "updatedAt": "2026-12-31T23:22:20.420Z",
       "hp": "91",
       "abs": "4",
       "ac": "10",
@@ -439,10 +441,12 @@
           "note": ""
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "beserk"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T16:14:09.616Z",
+      "updatedAt": "2026-12-31T23:22:20.560Z",
       "hp": "147",
       "abs": "8",
       "ac": "10",
@@ -629,10 +633,13 @@
           "note": ""
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "fearful-howl",
+        "howl-effect"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T12:02:37.044Z",
+      "updatedAt": "2026-12-31T23:22:20.707Z",
       "hp": "91",
       "abs": "4",
       "ac": "12",
@@ -1194,10 +1201,12 @@
           "note": ""
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "paralyze"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T12:02:38.475Z",
+      "updatedAt": "2026-12-31T23:22:20.819Z",
       "hp": "19",
       "abs": "0/armor",
       "ac": "13",
@@ -1246,11 +1255,12 @@
         }
       ],
       "abilities": [
-        "poison-slowing-dizzy"
+        "poison-slowing-dizzy",
+        "paralyze"
       ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T12:02:38.800Z",
+      "updatedAt": "2026-12-31T23:22:20.949Z",
       "hp": "41",
       "abs": "0",
       "ac": "14",
@@ -2262,10 +2272,12 @@
           "note": ""
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "giant-clubbing"
+      ],
       "review": true,
       "game": "in",
-      "updatedAt": "2026-12-31T16:14:10.292Z",
+      "updatedAt": "2026-12-31T23:22:21.064Z",
       "hp": "230",
       "abs": "9",
       "ac": "9",
@@ -2320,10 +2332,12 @@
           "note": ""
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "giant-clubbing"
+      ],
       "review": true,
       "game": "in",
-      "updatedAt": "2026-12-31T16:14:10.417Z",
+      "updatedAt": "2026-12-31T23:22:21.197Z",
       "hp": "350",
       "abs": "11",
       "ac": "9",
@@ -7823,5 +7837,5 @@
       "updatedAt": "2026-12-31T17:46:25.080Z"
     }
   ],
-  "updatedAt": "2026-12-31T21:09:33.222Z"
+  "updatedAt": "2026-12-31T23:22:21.240Z"
 }
