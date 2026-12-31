@@ -1,412 +1,6 @@
 {
   "monsters": [
     {
-      "id": "human-warrior-lvl-1",
-      "name": "Human Warrior",
-      "variant": "Lvl 1",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "16",
-        "aim": "10",
-        "bal": "10",
-        "hea": "14",
-        "int": "10",
-        "wis": "10",
-        "cha": "10"
-      },
-      "attacks": [
-        {
-          "name": "Longsword",
-          "type": "S",
-          "hit": "+0",
-          "dam": "1d8+3",
-          "note": ""
-        },
-        {
-          "name": "M. Shield",
-          "type": "B",
-          "hit": "+0",
-          "dam": "2d6+3",
-          "note": ""
-        },
-        {
-          "name": "Crossbow",
-          "type": "P",
-          "hit": "+0",
-          "dam": "1d8",
-          "note": "60/120"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "",
-      "updatedAt": null,
-      "hp": "13",
-      "abs": "",
-      "ac": "10",
-      "obs": "+0",
-      "move": "",
-      "size": "M",
-      "lvl": "1",
-      "armour": "",
-      "loreDc": "",
-      "skills": "<p>2 PP weapon(+1)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p>",
-      "tactics": "",
-      "lore": "",
-      "notes": "<p>To hit (base): 1</p><p>Gammel statblok: Mus +3, Aim 0, Bal 0, Hea +2, Int 0, Wis 0, Cha 0 · hp 13 · angreb Longsword 2 1d8+3, M. Shield 4 2d6+3, Crossbow 2 1d8+2</p>",
-      "gameRules": ""
-    },
-    {
-      "id": "human-warrior-lvl-2",
-      "name": "Human Warrior",
-      "variant": "Lvl 2",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "16",
-        "aim": "10",
-        "bal": "10",
-        "hea": "14",
-        "int": "10",
-        "wis": "10",
-        "cha": "10"
-      },
-      "attacks": [
-        {
-          "name": "Longsword",
-          "type": "S",
-          "hit": "+1",
-          "dam": "1d8+3",
-          "note": ""
-        },
-        {
-          "name": "M. Shield",
-          "type": "B",
-          "hit": "+1",
-          "dam": "2d6+3",
-          "note": "Parry (secondary), kap. 1 Parry"
-        },
-        {
-          "name": "Crossbow",
-          "type": "P",
-          "hit": "+1",
-          "dam": "1d8",
-          "note": "60/120"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "in",
-      "updatedAt": "2026-12-31T16:14:09.044Z",
-      "hp": "19",
-      "abs": "3",
-      "ac": "10",
-      "obs": "+0",
-      "move": "",
-      "size": "M",
-      "lvl": "2",
-      "armour": "chain",
-      "loreDc": "",
-      "skills": "<p>4 PP weapon (+2)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p>",
-      "tactics": "",
-      "lore": "",
-      "notes": "<p>To hit (base): 2</p><p>Gammel statblok: Mus +3, Aim 0, Bal 0, Hea +2, Int 0, Wis 0, Cha 0 · hp 19 · angreb Longsword 4 1d8+3, M. Shield 5 2d6+3, Crossbow 3 1d8+2</p>",
-      "gameRules": ""
-    },
-    {
-      "id": "human-warrior-lvl-3",
-      "name": "Human Warrior",
-      "variant": "Lvl 3",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "16",
-        "aim": "10",
-        "bal": "10",
-        "hea": "14",
-        "int": "10",
-        "wis": "10",
-        "cha": "10"
-      },
-      "attacks": [
-        {
-          "name": "Longsword",
-          "type": "S",
-          "hit": "+2",
-          "dam": "1d8+3",
-          "note": ""
-        },
-        {
-          "name": "M. Shield",
-          "type": "B",
-          "hit": "+2",
-          "dam": "2d6+3",
-          "note": ""
-        },
-        {
-          "name": "Crossbow",
-          "type": "P",
-          "hit": "+1",
-          "dam": "1d8",
-          "note": "60/120"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "",
-      "updatedAt": null,
-      "hp": "25",
-      "abs": "",
-      "ac": "10",
-      "obs": "+0",
-      "move": "",
-      "size": "M",
-      "lvl": "3",
-      "armour": "",
-      "loreDc": "",
-      "skills": "<p>6 PP weapon(+2), FF (hit+1)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L3): +1 hit med ét bestemt våben (1 uges træning).</p>",
-      "tactics": "",
-      "lore": "",
-      "notes": "<p>To hit (base): 3</p><p>Gammel statblok: Mus +3, Aim 0, Bal 0, Hea +2, Int 0, Wis 0, Cha 0 · hp 25 · angreb Longsword 6 1d8+3, M. Shield 7 2d6+3, Crossbow 4 1d8+2</p>",
-      "gameRules": ""
-    },
-    {
-      "id": "human-warrior-lvl-4",
-      "name": "Human Warrior",
-      "variant": "Lvl 4",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "16",
-        "aim": "10",
-        "bal": "10",
-        "hea": "14",
-        "int": "10",
-        "wis": "10",
-        "cha": "10"
-      },
-      "attacks": [
-        {
-          "name": "Longsword",
-          "type": "S",
-          "hit": "+3/-2",
-          "dam": "1d8+3",
-          "note": ""
-        },
-        {
-          "name": "M. Shield",
-          "type": "B",
-          "hit": "+3/-2",
-          "dam": "2d6+3",
-          "note": "Parry (secondary), kap. 1 Parry"
-        },
-        {
-          "name": "Crossbow",
-          "type": "P",
-          "hit": "+2/-3",
-          "dam": "1d8",
-          "note": "60/120"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "in",
-      "updatedAt": "2026-12-31T16:14:09.206Z",
-      "hp": "31",
-      "abs": "3",
-      "ac": "10",
-      "obs": "+0",
-      "move": "",
-      "size": "M",
-      "lvl": "4",
-      "armour": "chain",
-      "loreDc": "",
-      "skills": "<p>8 PP weapon(+2/#2), FF (hit+1), Regular(+1 HP, +1 wis save)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L3): +1 hit med ét bestemt våben (1 uges træning).</p>",
-      "tactics": "",
-      "lore": "",
-      "notes": "<p>To hit (base): 4</p><p>Gammel statblok: Mus +3, Aim 0, Bal 0, Hea +2, Int 0, Wis 0, Cha 0 · hp 32 · angreb Longsword 7/2 1d8+3, M. Shield 8 2d6+3, Crossbow 5 1d8+2</p>",
-      "gameRules": ""
-    },
-    {
-      "id": "human-warrior-lvl-5",
-      "name": "Human Warrior",
-      "variant": "Lvl 5",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "16",
-        "aim": "10",
-        "bal": "10",
-        "hea": "14",
-        "int": "10",
-        "wis": "10",
-        "cha": "10"
-      },
-      "attacks": [
-        {
-          "name": "Longsword",
-          "type": "S",
-          "hit": "+4/-1",
-          "dam": "1d8+3",
-          "note": ""
-        },
-        {
-          "name": "M. Shield",
-          "type": "B",
-          "hit": "+4/-1",
-          "dam": "2d6+3",
-          "note": ""
-        },
-        {
-          "name": "Crossbow",
-          "type": "P",
-          "hit": "+2/-3",
-          "dam": "1d8",
-          "note": "60/120"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "",
-      "updatedAt": null,
-      "hp": "37",
-      "abs": "",
-      "ac": "10",
-      "obs": "+0",
-      "move": "",
-      "size": "M",
-      "lvl": "5",
-      "armour": "",
-      "loreDc": "",
-      "skills": "<p>10 PP weapon(+3/#2), FF (hit+2), / 1 def action (adv parry)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L5): +2 hit med sit favoritvåben.</p>",
-      "tactics": "",
-      "lore": "",
-      "notes": "<p>To hit (base): 5</p><p>Gammel statblok: Mus +3, Aim 0, Bal 0, Hea +2, Int 0, Wis 0, Cha 0 · hp 36 · angreb Longsword 8/3 1d8+3, M. Shield 10 2d6+3, Crossbow 7 1d8+2</p>",
-      "gameRules": ""
-    },
-    {
-      "id": "human-warrior-lvl-6",
-      "name": "Human Warrior",
-      "variant": "Lvl 6",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "16",
-        "aim": "10",
-        "bal": "10",
-        "hea": "14",
-        "int": "10",
-        "wis": "10",
-        "cha": "10"
-      },
-      "attacks": [
-        {
-          "name": "Longsword",
-          "type": "S",
-          "hit": "+5/+0",
-          "dam": "1d8+3",
-          "note": ""
-        },
-        {
-          "name": "M. Shield",
-          "type": "B",
-          "hit": "+5/+0",
-          "dam": "2d6+3",
-          "note": "Parry (secondary), kap. 1 Parry"
-        },
-        {
-          "name": "Crossbow",
-          "type": "P",
-          "hit": "+3/-2",
-          "dam": "1d8",
-          "note": "60/120"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "in",
-      "updatedAt": "2026-12-31T16:14:09.340Z",
-      "hp": "42",
-      "abs": "3",
-      "ac": "10",
-      "obs": "+0",
-      "move": "",
-      "size": "M",
-      "lvl": "6",
-      "armour": "chain",
-      "loreDc": "",
-      "skills": "<p>12 PP weapon(+3/#2), FF (hit+2), Regular(+2 HP, +1 wis save) / Actions (adv parry)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L5): +2 hit med sit favoritvåben.</p>",
-      "tactics": "",
-      "lore": "",
-      "notes": "<p>To hit (base): 6</p><p>Gammel statblok: Mus +3, Aim 0, Bal 0, Hea +2, Int 0, Wis 0, Cha 0 · hp 43 · angreb Longsword 11/6 1d8+3, M. Shield 11 2d6+3, Crossbow 8 1d8+2</p>",
-      "gameRules": ""
-    },
-    {
-      "id": "human-warrior-lvl-7",
-      "name": "Human Warrior",
-      "variant": "Lvl 7",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "16",
-        "aim": "10",
-        "bal": "10",
-        "hea": "14",
-        "int": "10",
-        "wis": "10",
-        "cha": "10"
-      },
-      "attacks": [
-        {
-          "name": "Longsword",
-          "type": "S",
-          "hit": "+6/+1",
-          "dam": "1d8+3",
-          "note": ""
-        },
-        {
-          "name": "M. Shield",
-          "type": "B",
-          "hit": "+5/+0",
-          "dam": "2d6+3",
-          "note": ""
-        },
-        {
-          "name": "Crossbow",
-          "type": "P",
-          "hit": "+3/-2",
-          "dam": "1d8",
-          "note": "60/120"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "",
-      "updatedAt": "2026-12-02T14:29:17.993Z",
-      "hp": "47",
-      "abs": "",
-      "ac": "10",
-      "obs": "+0",
-      "move": "",
-      "size": "M",
-      "lvl": "7",
-      "armour": "",
-      "loreDc": "",
-      "skills": "<p>14 PP weapon(+4/) FF (hit+2,crit+1), Regular(+3 HP, +1 wis,bal save) / Actions (adv parry); adv hit*</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L7): +3 hit med sit favoritvåben.</p>",
-      "tactics": "",
-      "lore": "",
-      "notes": "<p>To hit (base): 7</p><p>Gammel statblok: Mus +3, Aim 0, Bal 0, Hea +2, Int 0, Wis 0, Cha 0 · hp 49 · angreb Longsword 13/8 1d8+3, M. Shield 12 2d6+3, Crossbow 9/4 1d8+2</p>",
-      "gameRules": ""
-    },
-    {
       "id": "human-rogue-lvl-1",
       "name": "Human Rogue",
       "variant": "Lvl 1",
@@ -3483,226 +3077,6 @@
       "gameRules": ""
     },
     {
-      "id": "human-myrmidon-lvl-2",
-      "name": "Human Myrmidon",
-      "variant": "Lvl 2",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "17",
-        "aim": "14",
-        "bal": "14",
-        "hea": "13",
-        "int": "9",
-        "wis": "9",
-        "cha": "13"
-      },
-      "attacks": [
-        {
-          "name": "Weapon",
-          "type": "",
-          "hit": "+3",
-          "dam": "1d8+3",
-          "note": "3/2 angreb"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "",
-      "updatedAt": null,
-      "hp": "16",
-      "abs": "",
-      "ac": "12",
-      "obs": "",
-      "move": "",
-      "size": "M",
-      "lvl": "2",
-      "armour": "",
-      "loreDc": "",
-      "skills": "<p>Skills:</p><p>lvl 1+First aid(10), Riding(11), walking(10),</p><p>lvl3+tactics (10), survival (9)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p>",
-      "tactics": "<p>Using: Spear and body-shield. 2ndary either shortsword or javelin.</p><p>Tactics and abilities.</p><p>Lvl 1: Myrmidon armor (4/4/2) +1 moint, -2 move</p><p>Level 5+7 will normally have quality items (not included)</p>",
-      "lore": "",
-      "notes": "<p>lvl | 2 | 3 | 4 | 5* | 7*</p><p>HP | 42 | 46 | 50 | 55 | 68</p><p>AC | 9 | 9 | 9 | 9 | 9</p><p>Save | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 7/7/12/11</p><p>ThAC0-melee | 19 | 17 | 16 | 14 | 11</p><p>Dam(+) | 1d8+3 | 1d8+3 | 1d8+4 | 1d8+4 | 1d8+5</p><p>Spd | 5 | 4 | 3 | 3 | 2</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>ThAC0-Shield | 15 | 13 | 12 | 10 | 7</p><p>Parry | 2d6+7 | 2d6+7 | 2d6+7 | 2d6+8 | 2d6+9</p><p>ThAC0-mis | 19 | 17 | 16 | 14 | 11</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>Spd | 4 | 4 | 3 | 3 | 2</p><p>Gammel statblok: Mus 17, Sta 17, Aim 14, Bal 14, Hea 13, Int 9, Wis 9, Cha 13/13 · hp 42 · angreb Weapon  1d8+3</p>",
-      "gameRules": ""
-    },
-    {
-      "id": "human-myrmidon-lvl-3",
-      "name": "Human Myrmidon",
-      "variant": "Lvl 3",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "17",
-        "aim": "14",
-        "bal": "14",
-        "hea": "13",
-        "int": "9",
-        "wis": "9",
-        "cha": "13"
-      },
-      "attacks": [
-        {
-          "name": "Weapon",
-          "type": "",
-          "hit": "+4",
-          "dam": "1d8+3",
-          "note": "3/2 angreb"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "",
-      "updatedAt": null,
-      "hp": "21",
-      "abs": "",
-      "ac": "12",
-      "obs": "",
-      "move": "",
-      "size": "M",
-      "lvl": "3",
-      "armour": "",
-      "loreDc": "",
-      "skills": "<p>Skills:</p><p>lvl 1+First aid(10), Riding(11), walking(10),</p><p>lvl3+tactics (10), survival (9)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L3): +1 hit med ét bestemt våben (1 uges træning).</p>",
-      "tactics": "<p>Using: Spear and body-shield. 2ndary either shortsword or javelin.</p><p>Tactics and abilities.</p><p>Lvl 1: Myrmidon armor (4/4/2) +1 moint, -2 move</p><p>Level 5+7 will normally have quality items (not included)</p>",
-      "lore": "",
-      "notes": "<p>lvl | 2 | 3 | 4 | 5* | 7*</p><p>HP | 42 | 46 | 50 | 55 | 68</p><p>AC | 9 | 9 | 9 | 9 | 9</p><p>Save | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 7/7/12/11</p><p>ThAC0-melee | 19 | 17 | 16 | 14 | 11</p><p>Dam(+) | 1d8+3 | 1d8+3 | 1d8+4 | 1d8+4 | 1d8+5</p><p>Spd | 5 | 4 | 3 | 3 | 2</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>ThAC0-Shield | 15 | 13 | 12 | 10 | 7</p><p>Parry | 2d6+7 | 2d6+7 | 2d6+7 | 2d6+8 | 2d6+9</p><p>ThAC0-mis | 19 | 17 | 16 | 14 | 11</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>Spd | 4 | 4 | 3 | 3 | 2</p><p>Gammel statblok: Mus 17, Sta 17, Aim 14, Bal 14, Hea 13, Int 9, Wis 9, Cha 13/13 · hp 46 · angreb Weapon  1d8+3</p>",
-      "gameRules": ""
-    },
-    {
-      "id": "human-myrmidon-lvl-4",
-      "name": "Human Myrmidon",
-      "variant": "Lvl 4",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "17",
-        "aim": "14",
-        "bal": "14",
-        "hea": "13",
-        "int": "9",
-        "wis": "9",
-        "cha": "13"
-      },
-      "attacks": [
-        {
-          "name": "Weapon",
-          "type": "",
-          "hit": "+5/+0",
-          "dam": "1d8+3",
-          "note": "3/2 angreb"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "",
-      "updatedAt": null,
-      "hp": "26",
-      "abs": "",
-      "ac": "12",
-      "obs": "",
-      "move": "",
-      "size": "M",
-      "lvl": "4",
-      "armour": "",
-      "loreDc": "",
-      "skills": "<p>Skills:</p><p>lvl 1+First aid(10), Riding(11), walking(10),</p><p>lvl3+tactics (10), survival (9)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L3): +1 hit med ét bestemt våben (1 uges træning).</p>",
-      "tactics": "<p>Using: Spear and body-shield. 2ndary either shortsword or javelin.</p><p>Tactics and abilities.</p><p>Lvl 1: Myrmidon armor (4/4/2) +1 moint, -2 move</p><p>Level 5+7 will normally have quality items (not included)</p>",
-      "lore": "",
-      "notes": "<p>lvl | 2 | 3 | 4 | 5* | 7*</p><p>HP | 42 | 46 | 50 | 55 | 68</p><p>AC | 9 | 9 | 9 | 9 | 9</p><p>Save | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 7/7/12/11</p><p>ThAC0-melee | 19 | 17 | 16 | 14 | 11</p><p>Dam(+) | 1d8+3 | 1d8+3 | 1d8+4 | 1d8+4 | 1d8+5</p><p>Spd | 5 | 4 | 3 | 3 | 2</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>ThAC0-Shield | 15 | 13 | 12 | 10 | 7</p><p>Parry | 2d6+7 | 2d6+7 | 2d6+7 | 2d6+8 | 2d6+9</p><p>ThAC0-mis | 19 | 17 | 16 | 14 | 11</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>Spd | 4 | 4 | 3 | 3 | 2</p><p>Gammel statblok: Mus 17, Sta 17, Aim 14, Bal 14, Hea 13, Int 9, Wis 9, Cha 13/13 · hp 50 · angreb Weapon  1d8+4</p>",
-      "gameRules": ""
-    },
-    {
-      "id": "human-myrmidon-lvl-5",
-      "name": "Human Myrmidon",
-      "variant": "Lvl 5",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "17",
-        "aim": "14",
-        "bal": "14",
-        "hea": "13",
-        "int": "9",
-        "wis": "9",
-        "cha": "13"
-      },
-      "attacks": [
-        {
-          "name": "Weapon",
-          "type": "S",
-          "hit": "+6/+1",
-          "dam": "1d8+3",
-          "note": "3/2 angreb"
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "",
-      "updatedAt": "2026-11-22T11:12:07.600Z",
-      "hp": "31",
-      "abs": "",
-      "ac": "12",
-      "obs": "",
-      "move": "",
-      "size": "M",
-      "lvl": "5",
-      "armour": "studded",
-      "loreDc": "",
-      "skills": "<p>Skills:</p><p>lvl 1+First aid(10), Riding(11), walking(10),</p><p>lvl3+tactics (10), survival (9)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L5): +2 hit med sit favoritvåben.</p>",
-      "tactics": "<p>Using: Spear and body-shield. 2ndary either shortsword or javelin.</p><p>Tactics and abilities.</p><p>Lvl 1: Myrmidon armor (4/4/2) +1 moint, -2 move</p><p>Level 5+7 will normally have quality items (not included)</p>",
-      "lore": "",
-      "notes": "<p>lvl | 2 | 3 | 4 | 5* | 7*</p><p>HP | 42 | 46 | 50 | 55 | 68</p><p>AC | 9 | 9 | 9 | 9 | 9</p><p>Save | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 7/7/12/11</p><p>ThAC0-melee | 19 | 17 | 16 | 14 | 11</p><p>Dam(+) | 1d8+3 | 1d8+3 | 1d8+4 | 1d8+4 | 1d8+5</p><p>Spd | 5 | 4 | 3 | 3 | 2</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>ThAC0-Shield | 15 | 13 | 12 | 10 | 7</p><p>Parry | 2d6+7 | 2d6+7 | 2d6+7 | 2d6+8 | 2d6+9</p><p>ThAC0-mis | 19 | 17 | 16 | 14 | 11</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>Spd | 4 | 4 | 3 | 3 | 2</p><p>Gammel statblok: Mus 17, Sta 17, Aim 14, Bal 14, Hea 13, Int 9, Wis 9, Cha 13/13 · hp 55 · angreb Weapon  1d8+4</p>",
-      "gameRules": ""
-    },
-    {
-      "id": "human-myrmidon-lvl-7",
-      "name": "Human Myrmidon",
-      "variant": "Lvl 7",
-      "group": "Human",
-      "image": "",
-      "attrs": {
-        "str": "17",
-        "aim": "14",
-        "bal": "14",
-        "hea": "13",
-        "int": "9",
-        "wis": "9",
-        "cha": "13"
-      },
-      "attacks": [
-        {
-          "name": "Weapon x2",
-          "type": "",
-          "hit": "+8/+3",
-          "dam": "1d8+3",
-          "note": ""
-        }
-      ],
-      "abilities": [],
-      "review": false,
-      "game": "",
-      "updatedAt": "2026-12-02T14:29:18.136Z",
-      "hp": "40",
-      "abs": "",
-      "ac": "12",
-      "obs": "",
-      "move": "",
-      "size": "M",
-      "lvl": "7",
-      "armour": "",
-      "loreDc": "",
-      "skills": "<p>Skills:</p><p>lvl 1+First aid(10), Riding(11), walking(10),</p><p>lvl3+tactics (10), survival (9)</p>",
-      "specials": "<p><strong>Kampevner</strong> (L1): Gratis Leather, Studded, Shield og Unarmed; 3 våben-grupper, så 1 per level (alle 8 på level 6); ét kampevne-valg hvert level, også Fighter styles.</p><p><strong>Favorite Weapon</strong> (L7): +3 hit med sit favoritvåben.</p>",
-      "tactics": "<p>Using: Spear and body-shield. 2ndary either shortsword or javelin.</p><p>Tactics and abilities.</p><p>Lvl 1: Myrmidon armor (4/4/2) +1 moint, -2 move</p><p>Level 5+7 will normally have quality items (not included)</p>",
-      "lore": "",
-      "notes": "<p>lvl | 2 | 3 | 4 | 5* | 7*</p><p>HP | 42 | 46 | 50 | 55 | 68</p><p>AC | 9 | 9 | 9 | 9 | 9</p><p>Save | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 6/6/11/10 | 7/7/12/11</p><p>ThAC0-melee | 19 | 17 | 16 | 14 | 11</p><p>Dam(+) | 1d8+3 | 1d8+3 | 1d8+4 | 1d8+4 | 1d8+5</p><p>Spd | 5 | 4 | 3 | 3 | 2</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>ThAC0-Shield | 15 | 13 | 12 | 10 | 7</p><p>Parry | 2d6+7 | 2d6+7 | 2d6+7 | 2d6+8 | 2d6+9</p><p>ThAC0-mis | 19 | 17 | 16 | 14 | 11</p><p>#att | 3/2 | 3/2 | 3/2 | 3/2 | 2</p><p>Spd | 4 | 4 | 3 | 3 | 2</p><p>Gammel statblok: Mus 17, Sta 17, Aim 14, Bal 14, Hea 13, Int 9, Wis 9, Cha 13/13 · hp 68 · angreb Weapon  1d8+5</p>",
-      "gameRules": ""
-    },
-    {
       "id": "zhentarim-soldier",
       "name": "Zhentarim Soldier",
       "variant": "",
@@ -5031,6 +4405,3096 @@
       "lore": "<p>no vitals</p><p>Ac10, bas 20,16,12, magic only 35% effective or +13 save</p><p>Thaco: -1, hp: 400</p><p>Breakth weapon 1 every 5 rounds:</p><p>Spels: mage lvl 1-5 all spells</p><p>Tail wipe attack: 1 every 2 rounds: dam 1d8+10, balance-half dam or fall to knee:    tail smash: 1d8+10, 10m cube, balance – half dam or fall flat</p><p>Wing buff: 1 every 3 rounds: blows 1d6+6 no abs, muscle check – dam or pushed 15m back</p><p>1 every round: bite: 4d6+20</p><p>2 every round: claws: area within 10m, dam 2d8+20, if hit muscle – half dam or be pushed 10m back</p><p>Size_ body 45m, tails 45m</p><p>Dragon fear: save-4 every 3 rounds or flee until save is made</p>",
       "notes": "<p>AC ikke beregnet — Bal mangler.</p><p>HP ikke omregnet — level eller Hea mangler.</p>",
       "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-lvl-1",
+      "name": "Human Barbarian",
+      "variant": "Lvl 1",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "19",
+        "aim": "10",
+        "bal": "11",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+0",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+0",
+          "dam": "1d8+4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:26.195Z",
+      "hp": "17",
+      "abs": "1",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-lvl-2",
+      "name": "Human Barbarian",
+      "variant": "Lvl 2",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "19",
+        "aim": "10",
+        "bal": "11",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d8+4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:26.287Z",
+      "hp": "25",
+      "abs": "1",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "2",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 4 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-lvl-3",
+      "name": "Human Barbarian",
+      "variant": "Lvl 3",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "19",
+        "aim": "10",
+        "bal": "11",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+2",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d8+4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-berserk-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:26.370Z",
+      "hp": "33",
+      "abs": "1",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I, Berserk II.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-lvl-4",
+      "name": "Human Barbarian",
+      "variant": "Lvl 4",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "19",
+        "aim": "10",
+        "bal": "11",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+3/-2",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+2/-3",
+          "dam": "1d8+4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-berserk-ii",
+        "kv-toughness-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:26.451Z",
+      "hp": "45",
+      "abs": "1",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "4",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 6 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I, Berserk II, Toughness I.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-lvl-5",
+      "name": "Human Barbarian",
+      "variant": "Lvl 5",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "19",
+        "aim": "10",
+        "bal": "11",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+4/-1",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+2/-3",
+          "dam": "1d8+4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-berserk-ii",
+        "kv-toughness-i",
+        "kv-berserk-iii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:26.558Z",
+      "hp": "54",
+      "abs": "1",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I, Berserk II, Toughness I, Berserk III.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-lvl-6",
+      "name": "Human Barbarian",
+      "variant": "Lvl 6",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "19",
+        "aim": "10",
+        "bal": "11",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+5/+0",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+3/-2",
+          "dam": "1d8+4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-berserk-ii",
+        "kv-toughness-i",
+        "kv-berserk-iii",
+        "kv-two-handed-style-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:26.642Z",
+      "hp": "61",
+      "abs": "1",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "6",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I, Berserk II, Toughness I, Berserk III, Two-Handed Style II.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-lvl-7",
+      "name": "Human Barbarian",
+      "variant": "Lvl 7",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "19",
+        "aim": "10",
+        "bal": "11",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+6/+1",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+3/-2",
+          "dam": "1d8+4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-berserk-ii",
+        "kv-toughness-i",
+        "kv-berserk-iii",
+        "kv-two-handed-style-ii",
+        "kv-menace"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:26.723Z",
+      "hp": "68",
+      "abs": "1",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "7",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I, Berserk II, Toughness I, Berserk III, Two-Handed Style II, Menace.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-elite-lvl-1",
+      "name": "Human Barbarian, Elite",
+      "variant": "Lvl 1",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "20",
+        "aim": "11",
+        "bal": "12",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+0",
+          "dam": "1d12+5",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+0",
+          "dam": "1d8+5",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:26.821Z",
+      "hp": "17",
+      "abs": "1",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 143 point buy (+10 over the normal build), +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-elite-lvl-2",
+      "name": "Human Barbarian, Elite",
+      "variant": "Lvl 2",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "20",
+        "aim": "11",
+        "bal": "12",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d12+5",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d8+5",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:26.912Z",
+      "hp": "25",
+      "abs": "1",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "2",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 4 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 143 point buy (+10 over the normal build), +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-elite-lvl-3",
+      "name": "Human Barbarian, Elite",
+      "variant": "Lvl 3",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "20",
+        "aim": "11",
+        "bal": "12",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+2",
+          "dam": "1d12+5",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d8+5",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-berserk-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:26.986Z",
+      "hp": "33",
+      "abs": "1",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I, Berserk II.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 143 point buy (+10 over the normal build), +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-elite-lvl-4",
+      "name": "Human Barbarian, Elite",
+      "variant": "Lvl 4",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "20",
+        "aim": "11",
+        "bal": "12",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+3/-2",
+          "dam": "1d12+5",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+2/-3",
+          "dam": "1d8+5",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-berserk-ii",
+        "kv-toughness-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:27.081Z",
+      "hp": "45",
+      "abs": "1",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "4",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 6 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I, Berserk II, Toughness I.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 143 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-elite-lvl-5",
+      "name": "Human Barbarian, Elite",
+      "variant": "Lvl 5",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "20",
+        "aim": "11",
+        "bal": "12",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+4/-1",
+          "dam": "1d12+5",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+2/-3",
+          "dam": "1d8+5",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-berserk-ii",
+        "kv-toughness-i",
+        "kv-berserk-iii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:27.167Z",
+      "hp": "54",
+      "abs": "1",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I, Berserk II, Toughness I, Berserk III.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 143 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-elite-lvl-6",
+      "name": "Human Barbarian, Elite",
+      "variant": "Lvl 6",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "20",
+        "aim": "11",
+        "bal": "12",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+5/+0",
+          "dam": "1d12+5",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+3/-2",
+          "dam": "1d8+5",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-berserk-ii",
+        "kv-toughness-i",
+        "kv-berserk-iii",
+        "kv-two-handed-style-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:27.243Z",
+      "hp": "61",
+      "abs": "1",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "6",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I, Berserk II, Toughness I, Berserk III, Two-Handed Style II.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 143 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-barbarian-elite-lvl-7",
+      "name": "Human Barbarian, Elite",
+      "variant": "Lvl 7",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "20",
+        "aim": "11",
+        "bal": "12",
+        "hea": "18",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+6/+1",
+          "dam": "1d12+5",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+3/-2",
+          "dam": "1d8+5",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-berserk-ii",
+        "kv-toughness-i",
+        "kv-berserk-iii",
+        "kv-two-handed-style-ii",
+        "kv-menace"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:27.342Z",
+      "hp": "68",
+      "abs": "1",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "7",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Axes + dagger, spear, crossbow gratis for alle). Valg: Berserk I, Two-Handed Style I, Berserk II, Toughness I, Berserk III, Two-Handed Style II, Menace.</p>",
+      "tactics": "<p>Uthgardt-style tribal warrior: leather, a two-handed axe and a rage.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 143 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-lvl-1",
+      "name": "Human Myrmidon",
+      "variant": "Lvl 1",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "17",
+        "aim": "12",
+        "bal": "12",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d8+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+2",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:27.438Z",
+      "hp": "15",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-lvl-2",
+      "name": "Human Myrmidon",
+      "variant": "Lvl 2",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "17",
+        "aim": "12",
+        "bal": "12",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+2",
+          "dam": "1d8+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+3",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:27.580Z",
+      "hp": "22",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "2",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 4 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-lvl-3",
+      "name": "Human Myrmidon",
+      "variant": "Lvl 3",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "17",
+        "aim": "12",
+        "bal": "12",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+3",
+          "dam": "1d8+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+3",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i",
+        "kv-riposte-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:27.675Z",
+      "hp": "29",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I, Riposte I.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-lvl-4",
+      "name": "Human Myrmidon",
+      "variant": "Lvl 4",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "17",
+        "aim": "12",
+        "bal": "12",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+4/-1",
+          "dam": "1d8+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+4/-1",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i",
+        "kv-riposte-i",
+        "kv-toughness-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:27.764Z",
+      "hp": "40",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "4",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 6 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I, Riposte I, Toughness I.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-lvl-5",
+      "name": "Human Myrmidon",
+      "variant": "Lvl 5",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "17",
+        "aim": "12",
+        "bal": "12",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+5/+0",
+          "dam": "1d8+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+4/-1",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i",
+        "kv-riposte-i",
+        "kv-toughness-i",
+        "kv-armour-training-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:27.844Z",
+      "hp": "48",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I, Riposte I, Toughness I, Armour Training I.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-lvl-6",
+      "name": "Human Myrmidon",
+      "variant": "Lvl 6",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "17",
+        "aim": "12",
+        "bal": "12",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+6/+1",
+          "dam": "1d8+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+5/+0",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i",
+        "kv-riposte-i",
+        "kv-toughness-i",
+        "kv-armour-training-i",
+        "kv-riposte-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:27.943Z",
+      "hp": "54",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "6",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I, Riposte I, Toughness I, Armour Training I, Riposte II.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-lvl-7",
+      "name": "Human Myrmidon",
+      "variant": "Lvl 7",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "17",
+        "aim": "12",
+        "bal": "12",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+7/+2",
+          "dam": "1d8+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+5/+0",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i",
+        "kv-riposte-i",
+        "kv-toughness-i",
+        "kv-armour-training-i",
+        "kv-riposte-ii",
+        "kv-shield-wall-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.026Z",
+      "hp": "61",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "7",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I, Riposte I, Toughness I, Armour Training I, Riposte II, Shield Wall II.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-elite-lvl-1",
+      "name": "Human Myrmidon, Elite",
+      "variant": "Lvl 1",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "13",
+        "bal": "12",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d8+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+2",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.108Z",
+      "hp": "17",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-elite-lvl-2",
+      "name": "Human Myrmidon, Elite",
+      "variant": "Lvl 2",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "13",
+        "bal": "12",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+2",
+          "dam": "1d8+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+3",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.207Z",
+      "hp": "25",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "2",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 4 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-elite-lvl-3",
+      "name": "Human Myrmidon, Elite",
+      "variant": "Lvl 3",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "13",
+        "bal": "12",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+3",
+          "dam": "1d8+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+3",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i",
+        "kv-riposte-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.295Z",
+      "hp": "33",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I, Riposte I.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-elite-lvl-4",
+      "name": "Human Myrmidon, Elite",
+      "variant": "Lvl 4",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "13",
+        "bal": "12",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+4/-1",
+          "dam": "1d8+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+4/-1",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i",
+        "kv-riposte-i",
+        "kv-toughness-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.379Z",
+      "hp": "45",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "4",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 6 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I, Riposte I, Toughness I.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-elite-lvl-5",
+      "name": "Human Myrmidon, Elite",
+      "variant": "Lvl 5",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "13",
+        "bal": "12",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+5/+0",
+          "dam": "1d8+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+4/-1",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i",
+        "kv-riposte-i",
+        "kv-toughness-i",
+        "kv-armour-training-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.482Z",
+      "hp": "54",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I, Riposte I, Toughness I, Armour Training I.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-elite-lvl-6",
+      "name": "Human Myrmidon, Elite",
+      "variant": "Lvl 6",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "13",
+        "bal": "12",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+6/+1",
+          "dam": "1d8+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+5/+0",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i",
+        "kv-riposte-i",
+        "kv-toughness-i",
+        "kv-armour-training-i",
+        "kv-riposte-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.569Z",
+      "hp": "61",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "6",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I, Riposte I, Toughness I, Armour Training I, Riposte II.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-myrmidon-elite-lvl-7",
+      "name": "Human Myrmidon, Elite",
+      "variant": "Lvl 7",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "13",
+        "bal": "12",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Long Sword",
+          "type": "S",
+          "hit": "+7/+2",
+          "dam": "1d8+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+5/+0",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-shield-wall-i",
+        "kv-riposte-i",
+        "kv-toughness-i",
+        "kv-armour-training-i",
+        "kv-riposte-ii",
+        "kv-shield-wall-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.657Z",
+      "hp": "68",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "7",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Shield Wall I, Riposte I, Toughness I, Armour Training I, Riposte II, Shield Wall II.</p>",
+      "tactics": "<p>Sword and normal shield (parry 2d6, +2) in chain.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-lvl-1",
+      "name": "Human Knight",
+      "variant": "Lvl 1",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "12",
+        "bal": "10",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+2",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.761Z",
+      "hp": "15",
+      "abs": "3",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-lvl-2",
+      "name": "Human Knight",
+      "variant": "Lvl 2",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "12",
+        "bal": "10",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+2",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+3",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.851Z",
+      "hp": "22",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "2",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 4 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-lvl-3",
+      "name": "Human Knight",
+      "variant": "Lvl 3",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "12",
+        "bal": "10",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+3",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+3",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-two-handed-style-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:28.934Z",
+      "hp": "29",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate, Two-Handed Style I.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-lvl-4",
+      "name": "Human Knight",
+      "variant": "Lvl 4",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "12",
+        "bal": "10",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+4/-1",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+4/-1",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-two-handed-style-i",
+        "kv-armour-training-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:29.047Z",
+      "hp": "36",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "4",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 6 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate, Two-Handed Style I, Armour Training I.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-lvl-5",
+      "name": "Human Knight",
+      "variant": "Lvl 5",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "12",
+        "bal": "10",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+5/+0",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+4/-1",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-two-handed-style-i",
+        "kv-armour-training-i",
+        "kv-toughness-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:29.133Z",
+      "hp": "48",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate, Two-Handed Style I, Armour Training I, Toughness I.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-lvl-6",
+      "name": "Human Knight",
+      "variant": "Lvl 6",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "12",
+        "bal": "10",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+6/+1",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+5/+0",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-two-handed-style-i",
+        "kv-armour-training-i",
+        "kv-toughness-i",
+        "kv-two-handed-style-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:29.221Z",
+      "hp": "54",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "6",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate, Two-Handed Style I, Armour Training I, Toughness I, Two-Handed Style II.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-lvl-7",
+      "name": "Human Knight",
+      "variant": "Lvl 7",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "12",
+        "bal": "10",
+        "hea": "17",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+7/+2",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+5/+0",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-two-handed-style-i",
+        "kv-armour-training-i",
+        "kv-toughness-i",
+        "kv-two-handed-style-ii",
+        "kv-armour-training-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:29.342Z",
+      "hp": "61",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "7",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate, Two-Handed Style I, Armour Training I, Toughness I, Two-Handed Style II, Armour Training II.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-elite-lvl-1",
+      "name": "Human Knight, Elite",
+      "variant": "Lvl 1",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "15",
+        "bal": "10",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+2",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+3",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:29.447Z",
+      "hp": "17",
+      "abs": "3",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-elite-lvl-2",
+      "name": "Human Knight, Elite",
+      "variant": "Lvl 2",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "15",
+        "bal": "10",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+3",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+4",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:29.538Z",
+      "hp": "25",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "2",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 4 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-elite-lvl-3",
+      "name": "Human Knight, Elite",
+      "variant": "Lvl 3",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "15",
+        "bal": "10",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+4",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+4",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-two-handed-style-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:29.649Z",
+      "hp": "33",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate, Two-Handed Style I.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-elite-lvl-4",
+      "name": "Human Knight, Elite",
+      "variant": "Lvl 4",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "15",
+        "bal": "10",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+5/+0",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+5/+0",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-two-handed-style-i",
+        "kv-armour-training-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:29.753Z",
+      "hp": "41",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "4",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 6 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate, Two-Handed Style I, Armour Training I.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-elite-lvl-5",
+      "name": "Human Knight, Elite",
+      "variant": "Lvl 5",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "15",
+        "bal": "10",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+6/+1",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+5/+0",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-two-handed-style-i",
+        "kv-armour-training-i",
+        "kv-toughness-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:29.874Z",
+      "hp": "54",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate, Two-Handed Style I, Armour Training I, Toughness I.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-elite-lvl-6",
+      "name": "Human Knight, Elite",
+      "variant": "Lvl 6",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "15",
+        "bal": "10",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+7/+2",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+6/+1",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-two-handed-style-i",
+        "kv-armour-training-i",
+        "kv-toughness-i",
+        "kv-two-handed-style-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:29.965Z",
+      "hp": "61",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "6",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate, Two-Handed Style I, Armour Training I, Toughness I, Two-Handed Style II.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-knight-elite-lvl-7",
+      "name": "Human Knight, Elite",
+      "variant": "Lvl 7",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "15",
+        "bal": "10",
+        "hea": "18",
+        "int": "9",
+        "wis": "10",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Sword",
+          "type": "S",
+          "hit": "+8/+3",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Crossbow 60/120",
+          "type": "P",
+          "hit": "+6/+1",
+          "dam": "1d8",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-two-handed-style-i",
+        "kv-armour-training-i",
+        "kv-toughness-i",
+        "kv-two-handed-style-ii",
+        "kv-armour-training-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:30.076Z",
+      "hp": "68",
+      "abs": "4",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "7",
+      "armour": "plate",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Slash Swords + dagger, spear, crossbow gratis for alle). Valg: Chain, Plate, Two-Handed Style I, Armour Training I, Toughness I, Two-Handed Style II, Armour Training II.</p>",
+      "tactics": "<p>Two-handed sword in plate (chain at level 1; plate needs Chain first, so from level 2).</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on str/hea. HP includes Toughness I (+1/level).</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-lvl-1",
+      "name": "Human Swashbuckler",
+      "variant": "Lvl 1",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "11",
+        "aim": "16",
+        "bal": "18",
+        "hea": "12",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+4",
+          "dam": "1d6",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+3",
+          "dam": "1d4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:30.172Z",
+      "hp": "11",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-lvl-2",
+      "name": "Human Swashbuckler",
+      "variant": "Lvl 2",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "11",
+        "aim": "16",
+        "bal": "18",
+        "hea": "12",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+5",
+          "dam": "1d6",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+4",
+          "dam": "1d4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:30.263Z",
+      "hp": "16",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "2",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 4 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-lvl-3",
+      "name": "Human Swashbuckler",
+      "variant": "Lvl 3",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "11",
+        "aim": "16",
+        "bal": "18",
+        "hea": "12",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+6",
+          "dam": "1d6",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+4",
+          "dam": "1d4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i",
+        "kv-swashbuckler-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:30.370Z",
+      "hp": "21",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I, Swashbuckler I.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-lvl-4",
+      "name": "Human Swashbuckler",
+      "variant": "Lvl 4",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "11",
+        "aim": "16",
+        "bal": "18",
+        "hea": "12",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+7/+2",
+          "dam": "1d6",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+5/+0",
+          "dam": "1d4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i",
+        "kv-swashbuckler-i",
+        "kv-single-weapon-style-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:30.467Z",
+      "hp": "26",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "4",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 6 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I, Swashbuckler I, Single Weapon Style II.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-lvl-5",
+      "name": "Human Swashbuckler",
+      "variant": "Lvl 5",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "11",
+        "aim": "16",
+        "bal": "18",
+        "hea": "12",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+8/+3",
+          "dam": "1d6",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+5/+0",
+          "dam": "1d4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i",
+        "kv-swashbuckler-i",
+        "kv-single-weapon-style-ii",
+        "kv-swashbuckler-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:30.595Z",
+      "hp": "31",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I, Swashbuckler I, Single Weapon Style II, Swashbuckler II.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-lvl-6",
+      "name": "Human Swashbuckler",
+      "variant": "Lvl 6",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "11",
+        "aim": "16",
+        "bal": "18",
+        "hea": "12",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+9/+4",
+          "dam": "1d6",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+6/+1",
+          "dam": "1d4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i",
+        "kv-swashbuckler-i",
+        "kv-single-weapon-style-ii",
+        "kv-swashbuckler-ii",
+        "kv-footwork-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:30.690Z",
+      "hp": "35",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "6",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I, Swashbuckler I, Single Weapon Style II, Swashbuckler II, Footwork I.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-lvl-7",
+      "name": "Human Swashbuckler",
+      "variant": "Lvl 7",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "11",
+        "aim": "16",
+        "bal": "18",
+        "hea": "12",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+10/+5",
+          "dam": "1d6",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+6/+1",
+          "dam": "1d4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i",
+        "kv-swashbuckler-i",
+        "kv-single-weapon-style-ii",
+        "kv-swashbuckler-ii",
+        "kv-footwork-i",
+        "kv-duelist-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:30.812Z",
+      "hp": "40",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "7",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I, Swashbuckler I, Single Weapon Style II, Swashbuckler II, Footwork I, Duelist II.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Normal build: 134 point buy, +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-elite-lvl-1",
+      "name": "Human Swashbuckler, Elite",
+      "variant": "Lvl 1",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "12",
+        "aim": "18",
+        "bal": "18",
+        "hea": "13",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+5",
+          "dam": "1d6+1",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+4",
+          "dam": "1d4+1",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:30.907Z",
+      "hp": "11",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-elite-lvl-2",
+      "name": "Human Swashbuckler, Elite",
+      "variant": "Lvl 2",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "12",
+        "aim": "18",
+        "bal": "18",
+        "hea": "13",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+6",
+          "dam": "1d6+1",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+5",
+          "dam": "1d4+1",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:31.028Z",
+      "hp": "16",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "2",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 4 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-elite-lvl-3",
+      "name": "Human Swashbuckler, Elite",
+      "variant": "Lvl 3",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "12",
+        "aim": "18",
+        "bal": "18",
+        "hea": "13",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+7",
+          "dam": "1d6+1",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+5",
+          "dam": "1d4+1",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i",
+        "kv-swashbuckler-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:31.126Z",
+      "hp": "21",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I, Swashbuckler I.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-elite-lvl-4",
+      "name": "Human Swashbuckler, Elite",
+      "variant": "Lvl 4",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "12",
+        "aim": "18",
+        "bal": "18",
+        "hea": "13",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+8/+3",
+          "dam": "1d6+1",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+6/+1",
+          "dam": "1d4+1",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i",
+        "kv-swashbuckler-i",
+        "kv-single-weapon-style-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:31.246Z",
+      "hp": "26",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "4",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 6 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I, Swashbuckler I, Single Weapon Style II.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-elite-lvl-5",
+      "name": "Human Swashbuckler, Elite",
+      "variant": "Lvl 5",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "12",
+        "aim": "18",
+        "bal": "18",
+        "hea": "13",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+9/+4",
+          "dam": "1d6+1",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+6/+1",
+          "dam": "1d4+1",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i",
+        "kv-swashbuckler-i",
+        "kv-single-weapon-style-ii",
+        "kv-swashbuckler-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:31.343Z",
+      "hp": "31",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I, Swashbuckler I, Single Weapon Style II, Swashbuckler II.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-elite-lvl-6",
+      "name": "Human Swashbuckler, Elite",
+      "variant": "Lvl 6",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "12",
+        "aim": "18",
+        "bal": "18",
+        "hea": "13",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+10/+5",
+          "dam": "1d6+1",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+7/+2",
+          "dam": "1d4+1",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i",
+        "kv-swashbuckler-i",
+        "kv-single-weapon-style-ii",
+        "kv-swashbuckler-ii",
+        "kv-footwork-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:31.468Z",
+      "hp": "35",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "6",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I, Swashbuckler I, Single Weapon Style II, Swashbuckler II, Footwork I.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on bal/aim.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "human-swashbuckler-elite-lvl-7",
+      "name": "Human Swashbuckler, Elite",
+      "variant": "Lvl 7",
+      "group": "Human",
+      "image": "",
+      "attrs": {
+        "str": "12",
+        "aim": "18",
+        "bal": "18",
+        "hea": "13",
+        "int": "10",
+        "wis": "8",
+        "cha": "9"
+      },
+      "attacks": [
+        {
+          "name": "Rapier",
+          "type": "P",
+          "hit": "+11/+6",
+          "dam": "1d6+1",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Dagger (thrown 20)",
+          "type": "P",
+          "hit": "+7/+2",
+          "dam": "1d4+1",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-single-weapon-style-i",
+        "kv-duelist-i",
+        "kv-swashbuckler-i",
+        "kv-single-weapon-style-ii",
+        "kv-swashbuckler-ii",
+        "kv-footwork-i",
+        "kv-duelist-ii"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2026-12-31T17:46:31.565Z",
+      "hp": "40",
+      "abs": "1",
+      "ac": "14",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "7",
+      "armour": "leather",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 8 våben-grupper (Pierce Swords + dagger, spear, crossbow gratis for alle). Valg: Single Weapon Style I, Duelist I, Swashbuckler I, Single Weapon Style II, Swashbuckler II, Footwork I, Duelist II.</p>",
+      "tactics": "<p>Rapier alone, leather, no shield: Swashbuckler I needs no shield and no armour DC mod.</p>",
+      "lore": "",
+      "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on bal/aim.</p>",
+      "gameRules": ""
     }
   ],
   "abilities": [
@@ -5237,7 +7701,127 @@
       "name": "Unbalancing Blow",
       "text": "",
       "updatedAt": null
+    },
+    {
+      "id": "kv-berserk-i",
+      "name": "Berserk I",
+      "text": "<p>Bonus action, once per fight, 3 rounds: +1d6 temporary HP (gone when the rage ends), and +1d4 dam on one attack each round. The round after, all rolls are at disadvantage. Only in armour without DC mod.</p>",
+      "updatedAt": "2026-12-31T17:46:23.290Z"
+    },
+    {
+      "id": "kv-two-handed-style-i",
+      "name": "Two-Handed Style I",
+      "text": "<p>Heavy Blow (kap. 1) with a two-handed weapon also raises the roll on the crit table: +1 per +1 dam taken.</p>",
+      "updatedAt": "2026-12-31T17:46:23.401Z"
+    },
+    {
+      "id": "kv-berserk-ii",
+      "name": "Berserk II",
+      "text": "<p>+2d6 temporary HP and +1d6 dam.</p>",
+      "updatedAt": "2026-12-31T17:46:23.495Z"
+    },
+    {
+      "id": "kv-toughness-i",
+      "name": "Toughness I",
+      "text": "<p>+1 HP per fighter level.</p>",
+      "updatedAt": "2026-12-31T17:46:23.600Z"
+    },
+    {
+      "id": "kv-berserk-iii",
+      "name": "Berserk III",
+      "text": "<p>Delay the effect of one critical by up to 2 rounds, and +1 abs while berserk.</p>",
+      "updatedAt": "2026-12-31T17:46:23.694Z"
+    },
+    {
+      "id": "kv-two-handed-style-ii",
+      "name": "Two-Handed Style II",
+      "text": "<p>Cleave: when an attack with a two-handed weapon drops a foe (0 HP or less), you may at once make one attack at another foe in reach, at the same to hit. Once per round.</p>",
+      "updatedAt": "2026-12-31T17:46:23.775Z"
+    },
+    {
+      "id": "kv-menace",
+      "name": "Menace",
+      "text": "<p>Melee attacks only. Declare it before you roll the attack. If the attack beats the target’s AC by 5 or more, is not parried and does damage, the target makes a Wis save DC 15 or is Frightened of you (kap. 1) for 1 round. Each further Menace on the same opponent in one fight: +5 to its save. One Menace or Goad per round – a declared one is used even if it fails.</p>",
+      "updatedAt": "2026-12-31T17:46:23.874Z"
+    },
+    {
+      "id": "kv-shield-wall-i",
+      "name": "Shield Wall I",
+      "text": "<p>Choose it for the round (no action): +2 AC. A parry with the shield that round is at disadvantage; weapon parries are normal.</p>",
+      "updatedAt": "2026-12-31T17:46:23.963Z"
+    },
+    {
+      "id": "kv-riposte-i",
+      "name": "Riposte I",
+      "text": "<p>When you win a parry by 10 or more, you may spend your bonus action on one counter-attack against that attacker with the parrying weapon. Normal to hit, no special attacks, weapon base dam only.</p>",
+      "updatedAt": "2026-12-31T17:46:24.042Z"
+    },
+    {
+      "id": "kv-armour-training-i",
+      "name": "Armour Training I",
+      "text": "<p>−2 to your armour's DC mod, and you sleep in metal armour as in leather.</p>",
+      "updatedAt": "2026-12-31T17:46:24.140Z"
+    },
+    {
+      "id": "kv-riposte-ii",
+      "name": "Riposte II",
+      "text": "<p>As I, when you win by 5 or more.</p>",
+      "updatedAt": "2026-12-31T17:46:24.230Z"
+    },
+    {
+      "id": "kv-shield-wall-ii",
+      "name": "Shield Wall II",
+      "text": "<p>As I, +3 AC.</p>",
+      "updatedAt": "2026-12-31T17:46:24.319Z"
+    },
+    {
+      "id": "kv-armour-training-ii",
+      "name": "Armour Training II",
+      "text": "<p>Bonus action, once per fight: your metal armour absorbs 2 more until your next turn.</p>",
+      "updatedAt": "2026-12-31T17:46:24.418Z"
+    },
+    {
+      "id": "kv-single-weapon-style-i",
+      "name": "Single Weapon Style I",
+      "text": "<p>+1 AC med ét våben (armour uden DC mod). Max medium sized weapon; needs a secondary action each round (see Til evnerne).</p>",
+      "updatedAt": "2026-12-31T17:46:24.502Z"
+    },
+    {
+      "id": "kv-duelist-i",
+      "name": "Duelist I",
+      "text": "<p>+2 parry dam with a single weapon. Only in armour without DC mod.</p>",
+      "updatedAt": "2026-12-31T17:46:24.578Z"
+    },
+    {
+      "id": "kv-swashbuckler-i",
+      "name": "Swashbuckler I",
+      "text": "<p>In armour without DC mod (leather, or heavier armour bought down to DC mod 0) or no armour, fighting with one weapon (no shield, no off-hand weapon): once per round you may parry with your bonus action, on top of the parries you already have. This parry also works under Single Weapon Style. Add your Bal mod to the roll of this parry.</p>",
+      "updatedAt": "2026-12-31T17:46:24.674Z"
+    },
+    {
+      "id": "kv-single-weapon-style-ii",
+      "name": "Single Weapon Style II",
+      "text": "<p>+2 AC med ét våben (armour uden DC mod). Max medium sized weapon; needs a secondary action each round (see Til evnerne).</p>",
+      "updatedAt": "2026-12-31T17:46:24.763Z"
+    },
+    {
+      "id": "kv-swashbuckler-ii",
+      "name": "Swashbuckler II",
+      "text": "<p>Find the Gap: in armour without DC mod, fighting with one weapon, a hit that beats the target’s AC by 10 or more ignores its abs, ½natural abs included.</p>",
+      "updatedAt": "2026-12-31T17:46:24.900Z"
+    },
+    {
+      "id": "kv-footwork-i",
+      "name": "Footwork I",
+      "text": "<p>When you Move (secondary) out of melee range, reactions against you are at disadvantage.</p>",
+      "updatedAt": "2026-12-31T17:46:24.998Z"
+    },
+    {
+      "id": "kv-duelist-ii",
+      "name": "Duelist II",
+      "text": "<p>+4 parry dam, and you parry missiles as melee attacks. Only in armour without DC mod.</p>",
+      "updatedAt": "2026-12-31T17:46:25.080Z"
     }
   ],
-  "updatedAt": "2026-12-31T16:14:11.480Z"
+  "updatedAt": "2026-12-31T17:46:31.605Z"
 }
