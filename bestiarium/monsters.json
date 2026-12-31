@@ -1062,10 +1062,10 @@
       "group": "Beasts",
       "image": "",
       "attrs": {
-        "str": "",
-        "aim": "",
-        "bal": "",
-        "hea": "",
+        "str": "22",
+        "aim": "12",
+        "bal": "15",
+        "hea": "18",
         "int": "",
         "wis": "",
         "cha": ""
@@ -1074,18 +1074,18 @@
         {
           "name": "Bite",
           "type": "P",
-          "hit": "+9/+4",
-          "dam": "1d8+7",
+          "hit": "+3/-2",
+          "dam": "1d8+13",
           "note": "+1d6"
         }
       ],
       "abilities": [],
-      "review": true,
+      "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T12:02:43.331Z",
-      "hp": "140",
+      "updatedAt": "2026-12-31T15:36:32.074Z",
+      "hp": "123",
       "abs": "4",
-      "ac": "11",
+      "ac": "12",
       "obs": "+3",
       "move": "25/12",
       "size": "L",
@@ -1096,7 +1096,7 @@
       "specials": "<p>Aura of cold: Anyone near a winter wolf suffers from frost damage, moving slower(-2 ini and taking 1d3 dam/rnd) (meleerange)</p><p>Breath of frost: each 3rd round the wolf can breathe a cone of cold air, stretching in a forward arc. Doing 10d6 dam. 1 Action.</p><p>Bite: If the beast bites a person the damage is increased with +1d6(no abs)</p>",
       "tactics": "",
       "lore": "<p>A giant Wolf, with ice cold blue eyes. Able to breathe ice cold air. The Hound of Auriel (Chaotic Evil, int 7)</p>",
-      "notes": "<p>Gammel statblok: hp 90, abs 3, ac 11, saves +5/+5/+6 · angreb Bite +9/+4 1d8+7</p><p>AC ikke beregnet — Bal mangler.</p><p>To hit ikke beregnet — level eller Aim mangler.</p><p>HP ikke omregnet — level eller Hea mangler.</p><p>Skade ikke omregnet — Str mangler.</p>",
+      "notes": "<p>Gammel statblok: hp 90, abs 3, ac 11, saves +5/+5/+6 · angreb Bite +9/+4 1d8+7</p><p>[2026-12-31] Scores foreslået fra Warg (Str 22, Aim 12, Bal 15, Hea 18), Jon godkendt. Før: HP 140, AC 11, Bite +9/+4 1d8+7.</p>",
       "gameRules": ""
     },
     {
@@ -5239,5 +5239,5 @@
       "updatedAt": null
     }
   ],
-  "updatedAt": "2026-12-31T12:02:43.365Z"
+  "updatedAt": "2026-12-31T15:36:32.119Z"
 }
