@@ -1878,10 +1878,14 @@
           "note": "30/80"
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "kv-menace",
+        "kv-goad",
+        "shield-parry"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T12:02:41.932Z",
+      "updatedAt": "2027-01-01T13:21:11.276Z",
       "hp": "75",
       "abs": "2+A",
       "ac": "12",
@@ -2024,10 +2028,14 @@
           "note": "50/100"
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "kv-menace",
+        "kv-goad",
+        "shield-parry"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T12:02:40.517Z",
+      "updatedAt": "2027-01-01T13:21:11.514Z",
       "hp": "15",
       "abs": "2",
       "ac": "14",
@@ -2075,10 +2083,13 @@
           "note": "40/80"
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "kv-menace",
+        "cleave"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T12:02:40.795Z",
+      "updatedAt": "2027-01-01T13:21:10.318Z",
       "hp": "123",
       "abs": "5",
       "ac": "8",
@@ -2126,10 +2137,13 @@
           "note": "2/1 angreb · 50/100"
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "kv-menace",
+        "cleave"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T16:14:10.146Z",
+      "updatedAt": "2027-01-01T13:21:10.426Z",
       "hp": "123",
       "abs": "6",
       "ac": "9",
@@ -2214,10 +2228,14 @@
           "note": "2 claws or Weapon(3/2) angreb"
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "kv-menace",
+        "kv-goad",
+        "shield-parry"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T12:02:41.366Z",
+      "updatedAt": "2027-01-01T13:21:11.393Z",
       "hp": "25",
       "abs": "3",
       "ac": "13",
@@ -2273,11 +2291,13 @@
         }
       ],
       "abilities": [
-        "giant-clubbing"
+        "giant-clubbing",
+        "kv-menace",
+        "cleave"
       ],
       "review": true,
       "game": "in",
-      "updatedAt": "2026-12-31T23:22:21.064Z",
+      "updatedAt": "2027-01-01T13:21:11.027Z",
       "hp": "230",
       "abs": "9",
       "ac": "9",
@@ -2333,11 +2353,13 @@
         }
       ],
       "abilities": [
-        "giant-clubbing"
+        "giant-clubbing",
+        "kv-menace",
+        "cleave"
       ],
       "review": true,
       "game": "in",
-      "updatedAt": "2026-12-31T23:22:21.197Z",
+      "updatedAt": "2027-01-01T13:21:10.669Z",
       "hp": "350",
       "abs": "11",
       "ac": "9",
@@ -2378,10 +2400,13 @@
           "note": "sword 1½+fist pary angreb"
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "kv-menace",
+        "cleave"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T12:02:42.503Z",
+      "updatedAt": "2027-01-01T13:21:10.564Z",
       "hp": "245",
       "abs": "11",
       "ac": "10",
@@ -2422,10 +2447,13 @@
           "note": "Sword(2/1)+hand parry angreb"
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "kv-menace",
+        "cleave"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T16:14:10.557Z",
+      "updatedAt": "2027-01-01T13:21:10.781Z",
       "hp": "333",
       "abs": "11",
       "ac": "10",
@@ -2516,10 +2544,13 @@
           "note": "2/1 angreb"
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "kv-menace",
+        "cleave"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T12:02:42.201Z",
+      "updatedAt": "2027-01-01T13:21:10.894Z",
       "hp": "99",
       "abs": "3",
       "ac": "10",
@@ -2560,10 +2591,13 @@
           "note": "3/2 angreb"
         }
       ],
-      "abilities": [],
+      "abilities": [
+        "kv-menace",
+        "cleave"
+      ],
       "review": false,
       "game": "in",
-      "updatedAt": "2026-12-31T16:14:10.680Z",
+      "updatedAt": "2027-01-01T13:21:11.145Z",
       "hp": "111",
       "abs": "3",
       "ac": "10",
@@ -7509,6 +7543,497 @@
       "lore": "",
       "notes": "<p>Elite: 144 point buy (+10 over the normal build), +2 human on bal/aim.</p>",
       "gameRules": ""
+    },
+    {
+      "id": "orc-barbarian-lvl-1",
+      "name": "Orc Barbarian",
+      "variant": "Lvl 1",
+      "group": "Humanoids",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "10",
+        "bal": "11",
+        "hea": "17",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+0",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+0",
+          "dam": "1d8+4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2027-01-01T13:21:09.216Z",
+      "hp": "15",
+      "abs": "2",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "studded",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Axes). Valg: Berserk I.</p>",
+      "tactics": "<p>Berserker of the war band: rage first, Menace on the first good hit, two-handed axe. Studded leather (Berserk allows it).</p>",
+      "lore": "<p>See the Orc entry for lore.</p>",
+      "notes": "<p>Orc build: 143 point buy (Elite fighter level), no racial bonus. Int/Wis/Cha 8. Armour: studded.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "orc-barbarian-lvl-3",
+      "name": "Orc Barbarian",
+      "variant": "Lvl 3",
+      "group": "Humanoids",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "10",
+        "bal": "11",
+        "hea": "17",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+2",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d8+4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-menace"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2027-01-01T13:21:09.347Z",
+      "hp": "29",
+      "abs": "2",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "studded",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Axes). Valg: Berserk I, Two-Handed Style I, Menace.</p>",
+      "tactics": "<p>Berserker of the war band: rage first, Menace on the first good hit, two-handed axe. Studded leather (Berserk allows it).</p>",
+      "lore": "<p>See the Orc entry for lore.</p>",
+      "notes": "<p>Orc build: 143 point buy (Elite fighter level), no racial bonus. Int/Wis/Cha 8. Armour: studded.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "orc-barbarian-lvl-5",
+      "name": "Orc Barbarian",
+      "variant": "Lvl 5",
+      "group": "Humanoids",
+      "image": "",
+      "attrs": {
+        "str": "18",
+        "aim": "10",
+        "bal": "11",
+        "hea": "17",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Two-Handed Axe",
+          "type": "S",
+          "hit": "+4/-1",
+          "dam": "1d12+4",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+2/-3",
+          "dam": "1d8+4",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-berserk-i",
+        "kv-two-handed-style-i",
+        "kv-menace",
+        "kv-berserk-ii",
+        "kv-armour-training-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2027-01-01T13:21:09.450Z",
+      "hp": "48",
+      "abs": "2",
+      "ac": "10",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "studded",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Axes). Valg: Berserk I, Two-Handed Style I, Menace, Berserk II, Armour Training I. Toughness I gratis (level 4).</p>",
+      "tactics": "<p>Berserker of the war band: rage first, Menace on the first good hit, two-handed axe. Studded leather (Berserk allows it).</p>",
+      "lore": "<p>See the Orc entry for lore.</p>",
+      "notes": "<p>Orc build: 143 point buy (Elite fighter level), no racial bonus. Int/Wis/Cha 8. Armour: studded.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "orc-shield-axe-lvl-1",
+      "name": "Orc Shield-Axe",
+      "variant": "Lvl 1",
+      "group": "Humanoids",
+      "image": "",
+      "attrs": {
+        "str": "17",
+        "aim": "12",
+        "bal": "12",
+        "hea": "17",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Battle Axe",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d8+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+1",
+          "dam": "1d8+3",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "shield-parry"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2027-01-01T13:21:09.584Z",
+      "hp": "15",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Axes). Valg: Chain.</p>",
+      "tactics": "<p>Line fighter: axe and normal shield (parry +2), chain. Goad pulls attacks onto him, Menace frightens the one he hits.</p>",
+      "lore": "<p>See the Orc entry for lore.</p>",
+      "notes": "<p>Orc build: 144 point buy (Elite fighter level), no racial bonus. Int/Wis/Cha 8. Armour: chain.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "orc-shield-axe-lvl-3",
+      "name": "Orc Shield-Axe",
+      "variant": "Lvl 3",
+      "group": "Humanoids",
+      "image": "",
+      "attrs": {
+        "str": "17",
+        "aim": "12",
+        "bal": "12",
+        "hea": "17",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Battle Axe",
+          "type": "S",
+          "hit": "+3",
+          "dam": "1d8+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+2",
+          "dam": "1d8+3",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-menace",
+        "kv-goad",
+        "shield-parry"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2027-01-01T13:21:09.686Z",
+      "hp": "29",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Axes). Valg: Chain, Menace, Goad.</p>",
+      "tactics": "<p>Line fighter: axe and normal shield (parry +2), chain. Goad pulls attacks onto him, Menace frightens the one he hits.</p>",
+      "lore": "<p>See the Orc entry for lore.</p>",
+      "notes": "<p>Orc build: 144 point buy (Elite fighter level), no racial bonus. Int/Wis/Cha 8. Armour: chain.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "orc-shield-axe-lvl-5",
+      "name": "Orc Shield-Axe",
+      "variant": "Lvl 5",
+      "group": "Humanoids",
+      "image": "",
+      "attrs": {
+        "str": "17",
+        "aim": "12",
+        "bal": "12",
+        "hea": "17",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Battle Axe",
+          "type": "S",
+          "hit": "+5/+0",
+          "dam": "1d8+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+3/-2",
+          "dam": "1d8+3",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-menace",
+        "kv-goad",
+        "kv-shield-wall-i",
+        "kv-riposte-i",
+        "shield-parry"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2027-01-01T13:21:09.830Z",
+      "hp": "48",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Axes). Valg: Chain, Menace, Goad, Shield Wall I, Riposte I. Toughness I gratis (level 4).</p>",
+      "tactics": "<p>Line fighter: axe and normal shield (parry +2), chain. Goad pulls attacks onto him, Menace frightens the one he hits.</p>",
+      "lore": "<p>See the Orc entry for lore.</p>",
+      "notes": "<p>Orc build: 144 point buy (Elite fighter level), no racial bonus. Int/Wis/Cha 8. Armour: chain.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "orc-bowman-lvl-1",
+      "name": "Orc Bowman",
+      "variant": "Lvl 1",
+      "group": "Humanoids",
+      "image": "",
+      "attrs": {
+        "str": "16",
+        "aim": "14",
+        "bal": "12",
+        "hea": "17",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Short Bow 40/80",
+          "type": "P",
+          "hit": "+2",
+          "dam": "1d6+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+2",
+          "dam": "1d8+3",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-long-shot"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2027-01-01T13:21:09.943Z",
+      "hp": "15",
+      "abs": "2",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "1",
+      "armour": "studded",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 3 våben-grupper (Missile + Axes). Valg: Long Shot.</p>",
+      "tactics": "<p>Bad shots by orc standards (Aim 14): skirmishing and ambush from cover, sniping. Hand axe when closed on.</p>",
+      "lore": "<p>See the Orc entry for lore.</p>",
+      "notes": "<p>Orc build: 144 point buy (Elite fighter level), no racial bonus. Int/Wis/Cha 8. Armour: studded.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "orc-bowman-lvl-3",
+      "name": "Orc Bowman",
+      "variant": "Lvl 3",
+      "group": "Humanoids",
+      "image": "",
+      "attrs": {
+        "str": "16",
+        "aim": "14",
+        "bal": "12",
+        "hea": "17",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Short Bow 40/80",
+          "type": "P",
+          "hit": "+3",
+          "dam": "1d6+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+3",
+          "dam": "1d8+3",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-long-shot",
+        "kv-armour-training-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2027-01-01T13:21:10.079Z",
+      "hp": "29",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "3",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 5 våben-grupper (Missile + Axes). Valg: Long Shot, Chain, Armour Training I.</p>",
+      "tactics": "<p>Bad shots by orc standards (Aim 14): skirmishing and ambush from cover, sniping. Hand axe when closed on.</p>",
+      "lore": "<p>See the Orc entry for lore.</p>",
+      "notes": "<p>Orc build: 144 point buy (Elite fighter level), no racial bonus. Int/Wis/Cha 8. Armour: chain.</p>",
+      "gameRules": ""
+    },
+    {
+      "id": "orc-bowman-lvl-5",
+      "name": "Orc Bowman",
+      "variant": "Lvl 5",
+      "group": "Humanoids",
+      "image": "",
+      "attrs": {
+        "str": "16",
+        "aim": "14",
+        "bal": "12",
+        "hea": "17",
+        "int": "8",
+        "wis": "8",
+        "cha": "8"
+      },
+      "attacks": [
+        {
+          "name": "Short Bow 40/80",
+          "type": "P",
+          "hit": "+4/-1",
+          "dam": "1d6+3",
+          "note": "Favorite Weapon"
+        },
+        {
+          "name": "Hand Axe (thrown 20/40)",
+          "type": "S",
+          "hit": "+4/-1",
+          "dam": "1d8+3",
+          "note": ""
+        }
+      ],
+      "abilities": [
+        "kv-long-shot",
+        "kv-armour-training-i"
+      ],
+      "review": false,
+      "game": "in",
+      "updatedAt": "2027-01-01T13:21:10.184Z",
+      "hp": "48",
+      "abs": "3",
+      "ac": "11",
+      "obs": "",
+      "move": "",
+      "size": "M",
+      "lvl": "5",
+      "armour": "chain",
+      "loreDc": "",
+      "skills": "",
+      "specials": "<p><strong>Kampevner</strong> (ch. 8): Gratis: Leather, Studded, Shield, Unarmed, 7 våben-grupper (Missile + Axes). Valg: Long Shot, Chain, Armour Training I. Toughness I gratis (level 4).</p>",
+      "tactics": "<p>Bad shots by orc standards (Aim 14): skirmishing and ambush from cover, sniping. Hand axe when closed on.</p>",
+      "lore": "<p>See the Orc entry for lore.</p>",
+      "notes": "<p>Orc build: 144 point buy (Elite fighter level), no racial bonus. Int/Wis/Cha 8. Armour: chain.</p>",
+      "gameRules": ""
     }
   ],
   "abilities": [
@@ -7719,20 +8244,20 @@
     {
       "id": "kv-berserk-i",
       "name": "Berserk I",
-      "text": "<p>Bonus action, once per fight, 3 rounds: +1d6 temporary HP (gone when the rage ends), and +1d4 dam on one attack each round. The round after, all rolls are at disadvantage. Only in armour without DC mod.</p>",
-      "updatedAt": "2026-12-31T17:46:23.290Z"
+      "text": "<p>Bonus action, once per fight, 3 rounds: +1d6 temporary HP (gone when the rage ends), and +1d4 dam on one attack each round. You cannot parry while raging. The round after, all rolls are at disadvantage. Only in leather or studded, whatever their DC mod, or no armour.</p>",
+      "updatedAt": "2027-01-01T13:21:07.735Z"
     },
     {
       "id": "kv-two-handed-style-i",
       "name": "Two-Handed Style I",
-      "text": "<p>Heavy Blow (kap. 1) with a two-handed weapon also raises the roll on the crit table: +1 per +1 dam taken.</p>",
-      "updatedAt": "2026-12-31T17:46:23.401Z"
+      "text": "<p>Heavy Blow (kap. 1) with a two-handed weapon: +1 dam per −1 to hit instead of −2. It cannot take your to-hit bonus below +0.</p>",
+      "updatedAt": "2027-01-01T13:21:08.049Z"
     },
     {
       "id": "kv-berserk-ii",
       "name": "Berserk II",
       "text": "<p>+2d6 temporary HP and +1d6 dam.</p>",
-      "updatedAt": "2026-12-31T17:46:23.495Z"
+      "updatedAt": "2027-01-01T13:21:07.891Z"
     },
     {
       "id": "kv-toughness-i",
@@ -7755,26 +8280,26 @@
     {
       "id": "kv-menace",
       "name": "Menace",
-      "text": "<p>Melee attacks only. Declare it before you roll the attack. If the attack beats the target’s AC by 5 or more, is not parried and does damage, the target makes a Wis save DC 15 or is Frightened of you (kap. 1) for 1 round. Each further Menace on the same opponent in one fight: +5 to its save. One Menace or Goad per round – a declared one is used even if it fails.</p>",
-      "updatedAt": "2026-12-31T17:46:23.874Z"
+      "text": "<p>Melee attacks only. Declare it before you roll the attack. If the attack beats the target’s AC by 5 or more, is not parried and does damage, the target makes a Wis save DC 15 or is Frightened of you (kap. 1) for 1 round. Each later Menace on the same opponent in one fight is DC 10, then DC 5, and so on. One Menace or Goad per round – a declared one is used even if it fails.</p>",
+      "updatedAt": "2027-01-01T13:21:08.402Z"
     },
     {
       "id": "kv-shield-wall-i",
       "name": "Shield Wall I",
-      "text": "<p>Choose it for the round (no action): +2 AC. A parry with the shield that round is at disadvantage; weapon parries are normal.</p>",
-      "updatedAt": "2026-12-31T17:46:23.963Z"
+      "text": "<p>Passive, no action: +1 AC while you use a shield. Parries are normal, the shield parry too.</p>",
+      "updatedAt": "2027-01-01T13:21:08.178Z"
     },
     {
       "id": "kv-riposte-i",
       "name": "Riposte I",
       "text": "<p>When you win a parry by 10 or more, you may spend your bonus action on one counter-attack against that attacker with the parrying weapon. Normal to hit, no special attacks, weapon base dam only.</p>",
-      "updatedAt": "2026-12-31T17:46:24.042Z"
+      "updatedAt": "2027-01-01T13:21:08.279Z"
     },
     {
       "id": "kv-armour-training-i",
       "name": "Armour Training I",
       "text": "<p>−2 to your armour's DC mod, and you sleep in metal armour as in leather.</p>",
-      "updatedAt": "2026-12-31T17:46:24.140Z"
+      "updatedAt": "2027-01-01T13:21:08.632Z"
     },
     {
       "id": "kv-riposte-ii",
@@ -7835,7 +8360,37 @@
       "name": "Duelist II",
       "text": "<p>+4 parry dam, and you parry missiles as melee attacks. Only in armour without DC mod.</p>",
       "updatedAt": "2026-12-31T17:46:25.080Z"
+    },
+    {
+      "id": "kv-goad",
+      "name": "Goad",
+      "text": "<p>Declare it before you roll the attack. If the attack beats the target’s AC by 5 or more, is not parried and does damage, the target makes a Wis save DC 15 or, until its next turn, has disadvantage attacking anyone but you. Each later Goad on the same opponent in one fight is DC 10, then DC 5, and so on. One Menace or Goad per round – a declared one is used even if it fails.</p>",
+      "updatedAt": "2027-01-01T13:21:08.503Z"
+    },
+    {
+      "id": "kv-long-shot",
+      "name": "Long Shot",
+      "text": "<p>+50 % range.</p>",
+      "updatedAt": "2027-01-01T13:21:08.742Z"
+    },
+    {
+      "id": "shield-parry",
+      "name": "Shield Parry",
+      "text": "<p>A parry with a shield. It is a parry like any other parry (kap. 1), with the shield's parry bonus: +1 buckler, +2 normal shield, +2 body shield (kap. 8, Shield). Shield Wall I adds +1 AC while you use a shield.</p>",
+      "updatedAt": "2027-01-01T13:21:08.873Z"
+    },
+    {
+      "id": "boon",
+      "name": "Boon",
+      "text": "<p>Cleric, primary action. You ask your god for a Boon: you choose the DC, and the table gives a pool of dice and the bonus die of each. An ally who asks can add one die from the pool to a roll, called before the roll. The pool lasts one round; the rest you may use yourself as a free action, at most the number others used +1. Example: a level 2 cleric calls a Boon at DC 15. The pool is 4 dice of 1d3. A fighter calls \"boon\" before his attack roll and adds 1d3 to it; a second ally adds 1d3 to a save. The cleric may then use up to 3 of the 4 dice himself next round, free action, each on a separate roll.</p><p>Source: kap. 8, Clerics Divine Blessing and Boon table (level 1-2: DC 10 = 4 dice +1d2, DC 15 = 4 dice +1d3, DC 20 = 5 dice +1d4).</p>",
+      "updatedAt": "2027-01-01T13:21:08.972Z"
+    },
+    {
+      "id": "priest-healing",
+      "name": "Priest Healing",
+      "text": "<p>Priest, heals a wound once (kap. 1: one healing per wound). Level 1: 1d8 + Wis mod. Level 2: 2d8 + 1½ × Wis mod. Level 3: 3d8 + 2 × Wis mod.</p><p>PLACEHOLDER – priest healing from level 4 – Jon's formula. Action cost and range – Jon.</p>",
+      "updatedAt": "2027-01-01T13:21:09.103Z"
     }
   ],
-  "updatedAt": "2026-12-31T23:22:21.240Z"
+  "updatedAt": "2027-01-01T13:21:11.559Z"
 }
